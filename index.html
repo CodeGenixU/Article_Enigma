@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enigma</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+    rel="stylesheet"
+    />
+</head>
+<body>
+    <div id = "main" class = "multi">
+        <div id = logo>
+            <img src="image/LOGO.jpeg" alt="Logo">
+        </div>
+        <div id = "title">
+            <h1>Enigma</h1>
+            <h3>Cryptographic Legend Lost in History</h3>
+        </div>
+    </div>
+    <div id = "nav" class = "pd">
+        <div class = "encir">
+            <h2>Table of Content</h2>
+        </div>
+        <div>
+            <ul>
+                <li><a href="#intro">What is Enigma?</a></li>
+                <li><a href="#history">History</a></li>
+                <li><a href="#mechanism">How Enigma works?</a></li>
+                <li><a href="#broken">Demise of Enigma</a></li>
+                <li><a href="#analysis">Cryptographic Analysis</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#footer">References</a></li>
+            </ul>
+        </div>
+    </div>
+    <div id = "intro" class="multi">
+        <div>
+        <h2>What is Enigma?</h2>
+        <p>The Enigma machine was an electro-mechanical cipher device and one of the most widely used encryption systems in modern history.
+             Its design relied on rotating internal wheels called rotors, which generated an astonishing number of letter permutations.
+              This complexity convinced many that Enigma was unbreakable.
+        </p>
+        <p>
+            During World War II, Enigma-encoded messages shaped military decisions across land, sea, and air, making the machine one of the
+             most influential instruments of wartime communication.
+        </p>
+        </div>
+        <div id = "iintro" class = "image">
+            <img src="https://ctlessons.org/images/enigma_machine.jpg" alt="Enigma">
+        </div>
+    </div>
+    <div id = "history" class="pd">
+        <h2>History</h2>
+        <p>
+            The story of Enigma begins in the early 1920s, when German engineer Arthur Scherbius invented the machine as a commercial cipher device.
+             Businesses and banks initially used it to protect private communications. But as political tensions rose in Europe,
+              the German military recognized its value and created more advanced, secure versions.
+        </p>
+        <p>
+            By the start of World War II, the Enigma machine had become the backbone of German military communication.
+             Each branch of the armed forces used slightly different versions,
+              and daily-changing rotor settings made the encryption appear impossible to penetrate.
+        </p>
+        <p>
+            The first major progress in breaking Enigma came not from the British,
+             but from a team of Polish cryptanalysts — Marian Rejewski, Jerzy Różycki, and Henryk Zygalski — who reconstructed the machine’s internal wiring in the 1930s.
+              Their discoveries, along with replica machines and mathematical methods, were shared with Britain and France shortly before the war.
+        </p>
+        <p>
+            At Bletchley Park, British codebreakers including Alan Turing, Gordon Welchman, and many others built on the Polish research. They developed the Bombe,
+             a machine designed to find Enigma settings automatically. This breakthrough allowed the Allies to read vast amounts of German communications,
+              providing critical intelligence throughout the war.
+        </p>
+    </div>
+    <div id = "mechanism" class = "pd">
+        <div id = "Overview" class="multi">
+            <div class = "text">
+                <h2>Overview</h2>
+                <p>The Enigma machine encrypted messages by passing an electrical signal through a series of components that constantly changed the substitution of letters.
+                    Each keypress triggered the rotors to rotate, altering the encryption path, which made every single letter encode differently—even if the same letter was pressed twice.
+                    This constantly shifting circuitry is what gave Enigma its enormous complexity and reputation for being unbreakable.
+                </p>
+            </div>
+            <div class = "image">
+                <img src="https://hackaday.com/wp-content/uploads/2017/08/enigma.jpg?w=800" alt="Structure of Enigma">
+            </div>
+        </div>
+        <div id = "keylamp" class="multi">
+            <div id = "ikl" class = "image">
+                <img src="https://cdn.vox-cdn.com/uploads/chorus_asset/file/2612926/vs04-16_18-04-13x1020.1334610470.jpg" alt="Keyboard and Lampboard">
+            </div>
+            <div class = "text">
+                <h2>Keyboard & Lampboard</h2>
+                <p>
+                    The process began when the operator pressed a key on the keyboard. Each key sent an electrical signal into the machine’s internal wiring.
+                    After traveling through the rotors and plugboard, the signal eventually lit up a letter on the lampboard, revealing the encrypted output.
+                </p>
+                <ul>
+                    <li>Keyboard = Input letter</li>
+                    <li>Lampboard = Output (encrypted) letter</li>
+                </ul>
+                <p>The same letter could never map to itself, which added another layer of difficulty for codebreakers.</p>
+            </div>
+        </div>
+        <div id = "plug" class = "multi">
+            <div class="text">
+                <h2>Plugboard</h2>
+                <p>
+                    Located at the front of the machine, the plugboard allowed operators to swap pairs of letters using cables. This created an additional substitution before and after the signal passed through the rotors.
+                    Even a few plugboard connections could dramatically increase the number of possible settings, making it one of Enigma’s strongest security features.
+                </p>
+                <p>
+                    In simple terms: the plugboard added an extra scramble before the main encryption began.
+                </p>
+            </div>
+            <div>
+                <img src="https://tse3.mm.bing.net/th/id/OIP.DyLRaRFraVi1rJJWbOktQwHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Plugboard">
+            </div>
+        </div>
+        <div id = "rotor" class = "multi">
+            <div>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Enigma_rotor_set.png/330px-Enigma_rotor_set.png" alt="Rotors">
+            </div>
+            <div class = "text">
+                <h2>Rotors</h2>
+                <p>
+                    The rotors were the heart of Enigma’s encryption system. Each rotor contained a unique internal wiring pattern that substituted one letter for another.
+                </p>
+                <p>Key elements:</p>
+                <ul>
+                    <li>Each keypress rotates the first rotor, changing the wiring path</li>
+                    <li>After one full rotation, the next rotor steps</li>
+                    <li>With 3–4 rotors in sequence, the number of possible combinations became astronomically large</li>
+                </ul>
+                <p>
+                    Because the rotors moved with every keypress, the same letter pressed twice could produce two different encrypted outputs.
+                </p>
+            </div>
+        </div>
+        <div id = "reflector" class="multi">
+            <div>
+                <h2>Reflector</h2>
+                <p>
+                    At the end of the rotor sequence sat the reflector, a special component that sent the electrical signal back through the rotors again along a different path.
+                </p>
+                <p>
+                    The reflector:
+                </p>
+                <ul>
+                    <li>Ensured encryption and decryption were symmetrical</li>
+                    <li>Doubled the complexity of each signal path</li>
+                    <li>Guaranteed that a letter never encrypted to itself</li>
+                </ul>
+                <p>
+                    The reflector is one of the features that made Enigma easy to use but ultimately contributed to its weaknesses, because it created predictable patterns that codebreakers later exploited.
+                </p>
+        </div>
+        <div >
+            <img src="https://www.cs.cornell.edu/courses/cs3110/2018sp/a1/reflector.jpg" alt="Reflector">
+        </div>
+    </div>
+    <div id = "broken">
+        <h2>Fall of Legend</h2>
+        <p>
+            Enigma’s downfall was not caused by a single discovery, but by a series of weaknesses that accumulated over time.
+             German operators routinely broke security procedures by repeating messages, reusing settings, or using predictable opening phrases such as weather reports.
+              These habits produced patterns that skilled codebreakers could analyze.
+        </p>
+        <p>
+            Additionally, the Allies captured key materials—including codebooks, rotor wirings, and naval settings—from submarines and weather ships.
+             This intelligence dramatically reduced the number of possibilities the codebreakers needed to test.
+        </p>
+        <p>
+            At Bletchley Park, mathematicians and engineers used these clues to design machines like the Bombe, which automated the search for Enigma settings.
+             As the war progressed, the Allies read a significant portion of German military traffic, effectively ending Enigma’s reliability as a secure encryption tool.
+        </p>
+    </div>
+    <div id = "analysis"> 
+        <p>
+            For years, Enigma sat at the heart of German command like a silent guardian — a machine of polished metal and clicking keys that promised absolute secrecy.
+             Soldiers trusted it. Commanders depended on it. And Germany believed it was unbreakable.
+        </p>
+        <p>
+            But every legend has cracks, and Enigma’s cracks did not appear all at once. They crept in quietly, like shadows stretching across a room.
+        </p>
+        <div>
+            <div class = "multi">
+                <i class="ri-arrow-right-s-fill"></i>
+                <h3>The First Cracks: Human Habits</h3>
+            </div>
+            <div>
+                <p>
+                    The downfall began not in a laboratory, but in the hands of ordinary radio operators. <br>
+                    Many were overworked, rushed, or simply careless. They reused phrases, repeated messages, and took shortcuts with rotor settings.
+                    Each time they did, they unknowingly whispered clues to the enemy — tiny patterns buried in streams of encrypted text.
+                </p>
+                <p>
+                    In a war full of machines, it was still human behavior that posed the greatest risk.
+                </p>
+            </div>
+        </div>
+        <div>
+            <div class = "multi">
+                <i class="ri-arrow-right-s-fill"></i>
+                <h3>Predictability: The Enemy of All Secrets</h3>
+            </div>
+            <div>
+                <p>
+                    The German military loved order. Reports followed fixed formats. Weather messages opened with the same words. Routine transmissions carried familiar patterns. <br>
+                    This discipline made the army efficient — but it made Enigma vulnerable.
+                </p>
+                <p>
+                    To a cryptanalyst, a predictable phrase is not harmless. It is a door left slightly open.
+                </p>
+            </div>
+        </div>
+        <div>
+            <div class = "multi">
+                <i class="ri-arrow-right-s-fill"></i>
+                <h3>Secrets Lost at Sea</h3>
+            </div>
+            <div>
+                <p>
+                    War is chaos, and in chaos, things are lost. <br>
+                    Ships sank. U-boats were captured. Crews abandoned codebooks in the rush to survive. <br>
+                    Each time a codebook fell into Allied hands, Enigma lost a little more of its mystery. <br>
+                    The enemy no longer faced an infinite puzzle — only a shrinking maze.
+                </p>
+            </div>
+        </div>
+        <div>
+            <div class="multi">
+                <i class="ri-arrow-right-s-fill"></i>
+                <h3>Machines Against Machines</h3>
+            </div>
+            
+            <p>
+                In the quiet rooms of Bletchley Park, engineers and mathematicians built their own machines — devices of spinning drums and snapping switches that mirrored Enigma’s logic. <br>
+                The Bombe did not break the code through guesswork. <br>
+                It attacked Enigma with its own weapon: mechanical precision.
+            </p>
+            <p>
+                The Germans trusted their machine. <br>
+                The Allies built one that was faster.
+            </p>
+        </div>
+        <div>
+            <h3>Closing Note: A Legend Unraveled</h3>
+            <p>
+                Enigma did not fall in a single moment.
+                It fell piece by piece — through small mistakes, predictable habits, captured secrets, and the relentless creativity of codebreakers working in the shadows.
+            </p>
+            <p>
+                In the end, the machine itself was strong, but the system around it was fragile. <br>
+                And that is how a legend unraveled.
+            </p>
+        </div>
+    </div>
+
+    <div id = "gallery">
+        <h2>Gallery</h2>
+        <div class="multi">
+            <div class="image">
+                <img src="https://thumbs.dreamstime.com/z/enigma-machine-legendary-encryption-device-used-to-decode-enemy-messages-wwii-bletchley-park-milton-keynes-britain-poland-298551246.jpg" alt="Enigma in use at Bletchley Park">
+                <p>Enigma machine in use at Bletchley Park</p>
+            </div>
+            <div class="image">
+                <img src="https://live.staticflickr.com/65535/49792182336_68c3ab8858_b.jpg" alt="Close-up of Enigma rotors">
+                <p>Close-up of Enigma rotors</p>
+            </div>
+            <div id = "Bombe" class="image">
+                <img src="https://images.magellantv.com/A_319_enigma.jpg" alt="Bombe machine used to break Enigma">
+                <p>Bombe machine used to break Enigma</p>
+            </div>
+        </div>
+    </div>
+    <div id = "footer">
+        <h2>References</h2>
+        <ul>
+            <li><a href="https://en.wikipedia.org/wiki/Enigma_machine">Enigma Machine - wikipedia</a></li>
+            <li><a href="https://youtu.be/ybkkiGtJmkM?si=pZMaOb7j1pzXZH6U">Enigma Machine - working</a></li>
+            <li><a href="https://enigmamuseum.com/">The Enigma Machine - Enigma Museum</a></li>
+        </ul>
+    </div>
+</body>
+</html>
